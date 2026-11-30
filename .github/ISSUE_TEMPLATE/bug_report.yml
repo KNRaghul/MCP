@@ -1,0 +1,48 @@
+name: Bug report
+description: Something is broken or behaves differently from the docs.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Security problems (redaction bypass, auth bypass, path traversal)
+        must go through [private reporting](https://github.com/KNRaghul/mcp-suite/security/advisories/new), not here.**
+  - type: dropdown
+    id: server
+    attributes:
+      label: Which server?
+      options: [auto_healer, privacy_handoff, local_batch, shared / transport, docs, other]
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The exact command line and the tool call arguments, if possible.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: stderr log (run with --log-level DEBUG)
+      description: Remove any secrets before pasting.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: "mcp-suite 0.2.0, mcp 2.3.0, Python 3.12, Ollama 0.13.5, macOS 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: MCP client
+      options: [Claude Desktop, Claude Code, Python ClientSession, Ollama / custom agent, other]

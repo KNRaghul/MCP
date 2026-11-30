@@ -1,0 +1,68 @@
+# --- Python bytecode / C extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- Packaging / build output
+build/
+dist/
+wheels/
+sdist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+MANIFEST
+
+# --- Tool caches (linters, type checkers, test runners, package managers)
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytest_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.uv-cache/
+.pdm-build/
+__pypackages__/
+.ipynb_checkpoints/
+node_modules/
+
+# --- Coverage
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.cover
+
+# --- Runtime data produced by the servers (keep secrets and artifacts out of git)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+batches/
+*.jsonl.partial
+.env
+.env.*
+!.env.example
+
+# --- Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

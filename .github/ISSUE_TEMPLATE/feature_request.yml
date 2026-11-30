@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement or a new capability.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: server
+    attributes:
+      label: Which server?
+      options: [auto_healer, privacy_handoff, local_batch, shared / transport, new server, docs]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the workflow and where it hurts today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Tool names, arguments, CLI flags. Sketches are welcome.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

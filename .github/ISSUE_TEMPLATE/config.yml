@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/KNRaghul/mcp-suite/security/advisories/new
+    about: Please report security issues privately, never as a public issue.
+  - name: Questions and ideas
+    url: https://github.com/KNRaghul/mcp-suite/discussions
+    about: Ask usage questions or share how you use MCP Suite.
