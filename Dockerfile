@@ -8,7 +8,7 @@
 #
 # Inside the container the servers bind 0.0.0.0, so set MCP_AUTH_TOKEN. Without it, the
 # servers log a warning, and privacy_handoff --mode local refuses to start.
-FROM python:3.12-slim AS build
+FROM python:3.15-slim AS build
 COPY --from=ghcr.io/astral-sh/uv:0.11 /uv /usr/local/bin/uv
 WORKDIR /src
 COPY pyproject.toml README.md LICENSE ./
@@ -16,7 +16,7 @@ COPY shared ./shared
 COPY servers ./servers
 RUN uv venv /opt/venv && uv pip install --python /opt/venv/bin/python ".[encryption]"
 
-FROM python:3.12-slim
+FROM python:3.15-slim
 RUN useradd --create-home --uid 10001 mcp && mkdir -p /data && chown mcp /data
 COPY --from=build /opt/venv /opt/venv
 COPY docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
